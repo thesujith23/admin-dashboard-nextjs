@@ -1,3 +1,5 @@
+export const dynamic = "force-dynamic"
+
 import ProductList from '../../components/ProductList'
 
 export const metadata = {
@@ -6,7 +8,7 @@ export const metadata = {
 }
 
 export default async function ProductsPage() {
-  const res = await fetch("https://fakestoreapi.com/products")
+  const res = await fetch("https://fakestoreapi.com/products",{ cache: "no-store" })
 
   if (!res.ok) {
     throw new Error("Failed to fetch products")

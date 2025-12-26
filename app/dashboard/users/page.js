@@ -1,3 +1,5 @@
+export const dynamic = "force-dynamic"
+
 import UserList from '../../components/UserList'
 
 export const metadata = {
